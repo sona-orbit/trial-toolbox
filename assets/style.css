@@ -283,3 +283,17 @@ details.faq { border-bottom: 1px solid var(--line); padding: 4px 0; }
 .guide-pager .next { text-align: right; }
 @media (max-width: 26em) { .site-header .nav-guide { display: none; } .guide-pager { grid-template-columns: 1fr; } .guide-pager .next { text-align: left; } }
 .post h2 .group-note { display: block; margin-top: 6px; font-family: var(--sans); font-size: .9rem; font-weight: 400; color: var(--ink-2); }
+
+/* 下載入口（2026-12-01） */
+.store.alt { background: transparent; color: var(--ink); border: 1px solid var(--line); font-weight: 500; }
+.store.alt:hover { color: var(--ink); }
+.get { flex: none; margin-inline-start: 10px; background: var(--ink); color: var(--on-ink); text-decoration: none; padding: 0 14px; min-height: 44px; display: inline-flex; align-items: center; border-radius: 10px; font-weight: 600; font-size: .92rem; white-space: nowrap; }
+.get:hover { color: var(--on-ink); opacity: .88; }
+.qr { display: flex; align-items: center; gap: 14px; margin-top: 16px; max-width: 26em; text-align: left; }
+.qr img { border-radius: 8px; flex: none; }
+.qr p { margin: 0; font-size: .92rem; color: var(--ink-2); }
+.qr b { display: block; color: var(--ink); }
+.cta .qr, .post-cta .qr { margin-inline: auto; }
+@media (max-width: 47.9em), (pointer: coarse) { .qr { display: none; } }
+@media (max-width: 47.9em) { .site-header .nav-support, .site-header .nav-privacy, .site-header .nav-home { display: none; } .get { margin-inline-start: 4px; padding: 0 11px; } }
+@media (max-width: 26em) { .site-header .nav-guide { display: none; } }
