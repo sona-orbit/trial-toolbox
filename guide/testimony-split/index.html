@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="審判工具箱">
 <meta property="og:title" content="依陳述人分開筆錄：供述切割教學｜審判工具箱">
 <meta property="og:description" content="用審判工具箱的「供述切割」，把幾卷卷證裡的筆錄依陳述人分開，同一個人在不同卷裡的筆錄放進同一個 PDF。這篇說明放入幾卷、核對陳述人、修改與排除、四個分檔設定，以及輸出的檔案。">
-<meta property="og:url" content="https://sonaorbit.app/trial-toolbox/guide/testimony-split/">
-<meta property="og:image" content="https://sonaorbit.app/trial-toolbox/assets/og.png">
+<meta property="og:url" content="https://sona-orbit.github.io/trial-toolbox/guide/testimony-split/">
+<meta property="og:image" content="https://sona-orbit.github.io/trial-toolbox/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://sonaorbit.app/trial-toolbox/guide/testimony-split/">
+<link rel="canonical" href="https://sona-orbit.github.io/trial-toolbox/guide/testimony-split/">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,8 +28,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&amp;display=swap&amp;text=%20Padehino%E3%80%81%E3%83%BB%E4%B8%80%E4%B8%89%E4%B8%8A%E4%B8%8D%E4%BA%86%E4%BA%8B%E4%BA%8C%E4%BA%BA%E4%BB%80%E4%BB%A5%E4%BD%B5%E4%BE%9B%E4%BE%9D%E4%BF%AE%E5%80%8B%E5%80%99%E5%81%9A%E5%85%A5%E5%85%B7%E5%87%BA%E5%88%86%E5%88%87%E5%88%A4%E5%88%B0%E5%89%B2%E5%8D%B7%E5%8F%AF%E5%90%88%E5%95%8F%E5%97%8E%E5%9C%A8%E5%A5%BD%E5%AD%97%E5%AD%B8%E5%AF%A9%E5%B0%8D%E5%B7%A5%E5%B8%B8%E5%B9%BE%E6%80%8E%E6%84%8F%E6%88%96%E6%8E%92%E6%94%B9%E6%94%BE%E6%95%99%E6%96%87%E6%96%B7%E6%99%82%E6%A0%B8%E6%A1%88%E6%AA%94%E6%AC%A1%E6%AD%A5%E6%B3%A8%E7%9A%84%E7%AC%AC%E7%AD%86%E7%AE%B1%E8%A6%81%E8%A6%8B%E8%BC%B8%E8%BE%A6%E8%BF%B0%E9%80%99%E9%8C%84%E9%8C%AF%E9%96%8B%E9%99%A4%E9%99%B3%E9%A1%8C%E9%BA%BC%EF%BC%8F%EF%BC%9A%EF%BC%9F">
 <link rel="stylesheet" href="../../assets/style.css?v=b2a7ec34">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/trial-toolbox/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "依陳述人分開筆錄：供述切割教學", "description": "用審判工具箱的「供述切割」，把幾卷卷證裡的筆錄依陳述人分開，同一個人在不同卷裡的筆錄放進同一個 PDF。這篇說明放入幾卷、核對陳述人、修改與排除、四個分檔設定，以及輸出的檔案。", "inLanguage": "zh-Hant", "mainEntityOfPage": "https://sonaorbit.app/trial-toolbox/guide/testimony-split/", "author": {"@type": "Person", "name": "Sona Orbit"}, "publisher": {"@type": "Organization", "name": "Sona Orbit"}, "about": {"@type": "SoftwareApplication", "name": "審判工具箱", "url": "https://sonaorbit.app/trial-toolbox/"}, "datePublished": "2026-11-14", "dateModified": "2026-11-14"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "可以一次放好幾卷嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。供述切割可以一次放好幾卷，同一個人在警卷、偵卷、院卷裡的筆錄會整理進同一個檔案。"}}, {"@type": "Question", "name": "陳述人判斷錯了怎麼辦？", "acceptedAnswer": {"@type": "Answer", "text": "在確認與預覽這一步選那幾份文件，按「修改陳述人…」改角色和姓名；不要的文件按「排除／納入」排除。"}}, {"@type": "Question", "name": "可以輸出文字檔嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。輸出設定勾「同時輸出 Markdown」，每個 PDF 會多一份 .md；再勾「Markdown 只留這個人自己的問答」，文字檔只留那位陳述人的問答。"}}]}</script><script defer src="https://sonaorbit.app/ads.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "依陳述人分開筆錄：供述切割教學", "description": "用審判工具箱的「供述切割」，把幾卷卷證裡的筆錄依陳述人分開，同一個人在不同卷裡的筆錄放進同一個 PDF。這篇說明放入幾卷、核對陳述人、修改與排除、四個分檔設定，以及輸出的檔案。", "inLanguage": "zh-Hant", "mainEntityOfPage": "https://sona-orbit.github.io/trial-toolbox/guide/testimony-split/", "author": {"@type": "Person", "name": "Sona Orbit"}, "publisher": {"@type": "Organization", "name": "Sona Orbit"}, "about": {"@type": "SoftwareApplication", "name": "審判工具箱", "url": "https://sona-orbit.github.io/trial-toolbox/"}, "datePublished": "2026-11-14", "dateModified": "2026-11-14"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "可以一次放好幾卷嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。供述切割可以一次放好幾卷，同一個人在警卷、偵卷、院卷裡的筆錄會整理進同一個檔案。"}}, {"@type": "Question", "name": "陳述人判斷錯了怎麼辦？", "acceptedAnswer": {"@type": "Answer", "text": "在確認與預覽這一步選那幾份文件，按「修改陳述人…」改角色和姓名；不要的文件按「排除／納入」排除。"}}, {"@type": "Question", "name": "可以輸出文字檔嗎？", "acceptedAnswer": {"@type": "Answer", "text": "可以。輸出設定勾「同時輸出 Markdown」，每個 PDF 會多一份 .md；再勾「Markdown 只留這個人自己的問答」，文字檔只留那位陳述人的問答。"}}]}</script><script defer src="https://sona-orbit.github.io/ads.js"></script>
 </head>
 <body>
 <header class="site-header"><div class="wrap bar">
