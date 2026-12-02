@@ -2,7 +2,7 @@
 
 Trial Toolbox is an app for lawyers and paralegals in Taiwan that turns the PDF case files you get from file inspection into something you can work with. Thirteen tools cover bookmarking, splitting transcripts by speaker, full-text search, exhibit books, de-identification and downloading court judgments. Case files are processed only on your device and never uploaded; no account is needed. Available on Mac, iPhone and iPad, in Traditional Chinese, on the Taiwan App Store.
 
-[Website](https://sona-orbit.github.io/trial-toolbox/) · [App Store (iPhone and iPad)](https://apps.apple.com/tw/app/%E5%AF%A9%E5%88%A4%E5%B7%A5%E5%85%B7%E7%AE%B1/id6834688465) · [iPhone](https://sona-orbit.github.io/trial-toolbox/iphone/) · [iPad](https://sona-orbit.github.io/trial-toolbox/ipad/) · [Guide](https://sona-orbit.github.io/trial-toolbox/guide/) · [Support](https://sona-orbit.github.io/trial-toolbox/support/) · [Privacy](https://sona-orbit.github.io/trial-toolbox/privacy/)
+[Website](https://sonaorbit.app/trial-toolbox/) · [App Store (iPhone and iPad)](https://apps.apple.com/tw/app/%E5%AF%A9%E5%88%A4%E5%B7%A5%E5%85%B7%E7%AE%B1/id6834688465) · [iPhone](https://sonaorbit.app/trial-toolbox/iphone/) · [iPad](https://sonaorbit.app/trial-toolbox/ipad/) · [Guide](https://sonaorbit.app/trial-toolbox/guide/) · [Support](https://sonaorbit.app/trial-toolbox/support/) · [Privacy](https://sonaorbit.app/trial-toolbox/privacy/)
 
 ## Features
 
@@ -19,13 +19,13 @@ Trial Toolbox is an app for lawyers and paralegals in Taiwan that turns the PDF 
 
 These articles are in Traditional Chinese.
 
-- [Trial Toolbox for iPhone and iPad: scan, look up judgments and organize case files at court](https://sona-orbit.github.io/trial-toolbox/blog/trial-toolbox-iphone-ipad-launch/)
-- [Before handing case files to AI: de-identify, hand over, then restore](https://sona-orbit.github.io/trial-toolbox/blog/case-files-to-ai-deidentify-restore/)
-- [Organizing electronic case files: bookmarks, transcripts by speaker, search across files](https://sona-orbit.github.io/trial-toolbox/blog/organize-case-files-after-inspection/)
+- [Trial Toolbox for iPhone and iPad: scan, look up judgments and organize case files at court](https://sonaorbit.app/trial-toolbox/blog/trial-toolbox-iphone-ipad-launch/)
+- [Before handing case files to AI: de-identify, hand over, then restore](https://sonaorbit.app/trial-toolbox/blog/case-files-to-ai-deidentify-restore/)
+- [Organizing electronic case files: bookmarks, transcripts by speaker, search across files](https://sonaorbit.app/trial-toolbox/blog/organize-case-files-after-inspection/)
 
 ## About this repository
 
-- Source of the Trial Toolbox website, served by GitHub Pages at https://sona-orbit.github.io/trial-toolbox/
+- Source of the Trial Toolbox website, served by GitHub Pages at https://sonaorbit.app/trial-toolbox/
 - Traditional Chinese only (home, iPhone and iPad pages, guide, support, privacy, articles).
 - Static HTML/CSS generated elsewhere; no build step on this repository.
 - Published by Sona Orbit. Issues and pull requests are turned off.

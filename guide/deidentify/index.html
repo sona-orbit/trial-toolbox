@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="審判工具箱">
 <meta property="og:title" content="把卷證裡的個資換成代號：去識別化教學｜審判工具箱">
 <meta property="og:description" content="用審判工具箱找出卷證裡的姓名、身分證字號、電話、地址等個資，逐項確認後，輸出換成「姓名A」這類代號的文字檔；之後再用「還原」把含代號的文字換回原文。這篇也說明它會漏掉哪些個資。">
-<meta property="og:url" content="https://sona-orbit.github.io/trial-toolbox/guide/deidentify/">
-<meta property="og:image" content="https://sona-orbit.github.io/trial-toolbox/assets/og.png">
+<meta property="og:url" content="https://sonaorbit.app/trial-toolbox/guide/deidentify/">
+<meta property="og:image" content="https://sonaorbit.app/trial-toolbox/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://sona-orbit.github.io/trial-toolbox/guide/deidentify/">
+<link rel="canonical" href="https://sonaorbit.app/trial-toolbox/guide/deidentify/">
 <link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon-32.png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,8 +28,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&amp;display=swap&amp;text=%20DFPadehino%E3%80%81%E3%83%BB%E4%B8%80%E4%B8%89%E4%B8%8A%E4%B8%8D%E4%BA%86%E4%BA%8B%E4%BA%8C%E4%BB%80%E4%BB%A3%E4%BD%9C%E5%80%8B%E5%81%9A%E5%85%A5%E5%85%B7%E5%87%BA%E5%88%A4%E5%88%A5%E5%88%B0%E5%8B%95%E5%8C%96%E5%8D%B7%E5%8E%9F%E5%8E%BB%E5%95%8F%E5%97%8E%E5%9B%9E%E5%9C%A8%E5%A1%97%E5%A7%8B%E5%AD%B8%E5%AF%A9%E5%B0%8D%E5%B0%B1%E5%B7%A5%E5%B8%B8%E5%BC%8F%E6%84%8F%E6%88%90%E6%89%BE%E6%8A%8A%E6%8E%89%E6%8E%92%E6%8F%9B%E6%94%BE%E6%95%99%E6%96%87%E6%96%B9%E6%9B%BF%E6%9C%83%E6%9C%89%E6%9F%A5%E6%A0%BC%E6%AA%A2%E6%AD%A5%E6%B2%92%E6%B3%A8%E6%BC%8F%E7%82%BA%E7%85%A7%E7%94%9F%E7%94%A2%E7%94%A8%E7%9A%84%E7%9B%AE%E7%A2%BA%E7%AC%AC%E7%AE%B1%E8%87%AA%E8%88%87%E8%99%9F%E8%A1%A8%E8%A3%9C%E8%A3%A1%E8%A6%81%E8%A6%8B%E8%AA%8D%E8%AD%89%E8%AD%98%E8%B3%87%E8%BC%B8%E9%80%90%E9%80%99%E9%80%9A%E9%81%8E%E9%81%AE%E9%81%B8%E9%82%84%E9%96%8B%E9%99%A4%E9%A0%85%E9%A1%8C%E9%BA%BC%E9%BB%91%EF%BC%8C%EF%BC%8F%EF%BC%9A%EF%BC%9F">
 <link rel="stylesheet" href="../../assets/style.css?v=b2a7ec34">
 <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/trial-toolbox/*"},{"not":{"selector_matches":"[download],[target=_blank],.no-prerender"}}]},"eagerness":"moderate"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "把卷證裡的個資換成代號：去識別化教學", "description": "用審判工具箱找出卷證裡的姓名、身分證字號、電話、地址等個資，逐項確認後，輸出換成「姓名A」這類代號的文字檔；之後再用「還原」把含代號的文字換回原文。這篇也說明它會漏掉哪些個資。", "inLanguage": "zh-Hant", "mainEntityOfPage": "https://sona-orbit.github.io/trial-toolbox/guide/deidentify/", "author": {"@type": "Person", "name": "Sona Orbit"}, "publisher": {"@type": "Organization", "name": "Sona Orbit"}, "about": {"@type": "SoftwareApplication", "name": "審判工具箱", "url": "https://sona-orbit.github.io/trial-toolbox/"}, "datePublished": "2026-11-14", "dateModified": "2026-11-14"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "去識別化會產生塗黑的 PDF 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。輸出的是個資換成代號（或○、███）的文字檔，格式是 Markdown 或純文字。原本的 PDF 不會被改動。"}}, {"@type": "Question", "name": "自動檢查通過，就代表沒有個資了嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不是。自動檢查只確認勾選過的字串沒有留在輸出裡。一開始就沒找到的個資（沒有稱謂的人名、只寫到區的地址、讀錯的字），檢查也找不到，送出前請自己再看一次。"}}, {"@type": "Question", "name": "為什麼還原沒有作用？", "acceptedAnswer": {"@type": "Answer", "text": "還原要用代號模式輸出時另存的對照表。選留姓或遮蔽輸出的，換不回來；AI 工具把代號改寫了的，也換不回來。"}}]}</script><script defer src="https://sona-orbit.github.io/ads.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "把卷證裡的個資換成代號：去識別化教學", "description": "用審判工具箱找出卷證裡的姓名、身分證字號、電話、地址等個資，逐項確認後，輸出換成「姓名A」這類代號的文字檔；之後再用「還原」把含代號的文字換回原文。這篇也說明它會漏掉哪些個資。", "inLanguage": "zh-Hant", "mainEntityOfPage": "https://sonaorbit.app/trial-toolbox/guide/deidentify/", "author": {"@type": "Person", "name": "Sona Orbit"}, "publisher": {"@type": "Organization", "name": "Sona Orbit"}, "about": {"@type": "SoftwareApplication", "name": "審判工具箱", "url": "https://sonaorbit.app/trial-toolbox/"}, "datePublished": "2026-11-14", "dateModified": "2026-11-14"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-Hant", "mainEntity": [{"@type": "Question", "name": "去識別化會產生塗黑的 PDF 嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不會。輸出的是個資換成代號（或○、███）的文字檔，格式是 Markdown 或純文字。原本的 PDF 不會被改動。"}}, {"@type": "Question", "name": "自動檢查通過，就代表沒有個資了嗎？", "acceptedAnswer": {"@type": "Answer", "text": "不是。自動檢查只確認勾選過的字串沒有留在輸出裡。一開始就沒找到的個資（沒有稱謂的人名、只寫到區的地址、讀錯的字），檢查也找不到，送出前請自己再看一次。"}}, {"@type": "Question", "name": "為什麼還原沒有作用？", "acceptedAnswer": {"@type": "Answer", "text": "還原要用代號模式輸出時另存的對照表。選留姓或遮蔽輸出的，換不回來；AI 工具把代號改寫了的，也換不回來。"}}]}</script><script defer src="https://sonaorbit.app/ads.js"></script>
 </head>
 <body>
 <header class="site-header"><div class="wrap bar">
