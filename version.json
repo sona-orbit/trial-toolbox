@@ -1,0 +1,7 @@
+{
+ "version": "1.0",
+ "build": 6,
+ "page": "https://sonaorbit.app/trial-toolbox/buy/#download",
+ "dmg": "https://sonaorbit.app/trial-toolbox/download/TrialToolbox-1.0-6.dmg",
+ "minimumSystem": "14.0"
+}
